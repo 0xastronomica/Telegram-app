@@ -1,0 +1,39 @@
+{
+  "name": "telegram-crypto-app",
+  "version": "1.0.0",
+  "description": "A messaging application with cryptocurrency payment features.",
+  "main": "backend/src/index.ts",
+  "scripts": {
+    "start": "node backend/src/index.js",
+    "build": "tsc -p backend/tsconfig.json",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "mongoose": "^5.10.9",
+    "jsonwebtoken": "^8.5.1",
+    "bcryptjs": "^2.4.3",
+    "stripe": "^8.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.1.2",
+    "ts-node": "^9.1.1",
+    "nodemon": "^2.0.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/telegram-crypto-app.git"
+  },
+  "keywords": [
+    "telegram",
+    "crypto",
+    "messaging",
+    "payment"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/telegram-crypto-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/telegram-crypto-app#readme"
+}

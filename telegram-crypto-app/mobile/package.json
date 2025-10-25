@@ -1,0 +1,40 @@
+{
+  "name": "telegram-crypto-app-mobile",
+  "version": "1.0.0",
+  "description": "Mobile application for Telegram-like messaging with cryptocurrency payment features.",
+  "main": "src/App.tsx",
+  "scripts": {
+    "start": "react-native start",
+    "build": "react-native build",
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "react": "17.0.2",
+    "react-native": "0.64.2",
+    "react-navigation": "^4.4.4",
+    "axios": "^0.21.1",
+    "web3": "^1.5.0"
+  },
+  "devDependencies": {
+    "eslint": "^7.32.0",
+    "jest": "^27.0.6",
+    "typescript": "^4.4.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/telegram-crypto-app.git"
+  },
+  "keywords": [
+    "telegram",
+    "crypto",
+    "messaging",
+    "mobile"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/yourusername/telegram-crypto-app/issues"
+  },
+  "homepage": "https://github.com/yourusername/telegram-crypto-app#readme"
+}
