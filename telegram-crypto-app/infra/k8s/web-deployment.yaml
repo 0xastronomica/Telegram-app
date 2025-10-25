@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: telegram-crypto-web
+  labels:
+    app: telegram-crypto-web
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: telegram-crypto-web
+  template:
+    metadata:
+      labels:
+        app: telegram-crypto-web
+    spec:
+      containers:
+      - name: web
+        image: your-docker-image:latest
+        ports:
+        - containerPort: 3000
+        env:
+        - name: REACT_APP_API_URL
+          value: "http://backend-service:5000"  # Update with your backend service URL
+        resources:
+          requests:
+            memory: "256Mi"
+            cpu: "500m"
+          limits:
+            memory: "512Mi"
+            cpu: "1"
+      imagePullSecrets:
+      - name: your-image-pull-secret  # Optional, if using a private registry
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: telegram-crypto-web
+spec:
+  type: ClusterIP
+  ports:
+  - port: 80
+    targetPort: 3000
+  selector:
+    app: telegram-crypto-web
